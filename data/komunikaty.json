@@ -1,8 +1,8 @@
 {
  "komunikaty": [],
  "zrodla_ok": {
-  "prad": false,
-  "gmina": true,
+  "prad": true,
+  "gmina": false,
   "powiat": false
  }
 }
