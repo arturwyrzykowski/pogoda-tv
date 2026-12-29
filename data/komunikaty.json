@@ -1,17 +1,5 @@
 {
- "komunikaty": [
-  {
-   "id": "pge-655049",
-   "typ": "prad",
-   "tytul": "Wyłączenie prądu — awaria",
-   "tekst": "Bartodzieje, Obryte, Psary, Psary-Maliki, Psary-Nowiny, Skłudy, Tocznabiel, Wielgolas",
-   "od": "2026-12-29T10:36+01:00",
-   "do": "2026-12-29T12:36+01:00",
-   "zrodlo": "PGE Dystrybucja",
-   "link": "https://pgedystrybucja.pl/wylaczenia/planowane-wylaczenia",
-   "wazne": true
-  }
- ],
+ "komunikaty": [],
  "zrodla_ok": {
   "prad": true,
   "gmina": false,
