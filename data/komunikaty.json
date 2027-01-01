@@ -1,17 +1,5 @@
 {
- "komunikaty": [
-  {
-   "id": "pge-655946",
-   "typ": "prad",
-   "tytul": "Wyłączenie prądu — awaria",
-   "tekst": "Sokołowo Włościańskie",
-   "od": "2027-01-01T02:20+01:00",
-   "do": "2027-01-01T04:20+01:00",
-   "zrodlo": "PGE Dystrybucja",
-   "link": "https://pgedystrybucja.pl/wylaczenia/planowane-wylaczenia",
-   "wazne": true
-  }
- ],
+ "komunikaty": [],
  "zrodla_ok": {
   "prad": true,
   "gmina": false,
