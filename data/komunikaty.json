@@ -1,5 +1,17 @@
 {
- "komunikaty": [],
+ "komunikaty": [
+  {
+   "id": "pge-656372",
+   "typ": "prad",
+   "tytul": "Wyłączenie prądu — awaria (także Zambski Kościelne!)",
+   "tekst": "Ciółkowo Małe, Ciółkowo Rządowe, Kalinowo, Obryte, Psary, Rozdziały, Skłudy, Tocznabiel, Zambski Kościelne, Zambski Stare",
+   "od": "2027-01-02T13:41+01:00",
+   "do": "2027-01-02T15:41+01:00",
+   "zrodlo": "PGE Dystrybucja",
+   "link": "https://pgedystrybucja.pl/wylaczenia/planowane-wylaczenia",
+   "wazne": true
+  }
+ ],
  "zrodla_ok": {
   "prad": true,
   "gmina": false,
